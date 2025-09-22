@@ -1,0 +1,7 @@
+E | ERMUND | ermund_profile.png
+P | PLAYER | null
+[SCRIPT SECTION]
+E| So you think you're brave huh?
+P| Yes... Captain Ermund!
+E| So you have chosen DEATH!
+P| Bring it on...!

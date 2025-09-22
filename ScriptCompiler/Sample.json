@@ -1,0 +1,26 @@
+{
+    "speakers": [
+        {
+            "name": "ERMUND",
+            "profile_image": "ermund_profile.png"
+        },
+        {
+            "name": "PLAYER",
+            "profile_image": "null"
+        }
+    ],
+    "script": {
+        "speaker": [
+            0,
+            1,
+            0,
+            1
+        ],
+        "lines": [
+            "So you think you're brave huh?",
+            "Yes... Captain Ermund!",
+            "So you have chosen DEATH!",
+            "Bring it on...!"
+        ]
+    }
+}
