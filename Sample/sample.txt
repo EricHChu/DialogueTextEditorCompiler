@@ -1,0 +1,10 @@
+[CHARACTER SECTION] 
+U | You | /img/player.png 
+A | Adam | /img/adam.png 
+P | Priscilla | /img/princess.png 
+ 
+[DIALOGUE SECTION]
+U | Hi there
+A | I'm adam
+U | Where's eve
+P | lorem ipsum dolor

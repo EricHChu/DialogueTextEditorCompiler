@@ -12,7 +12,7 @@ Format is:
 [CHARACTER SECTION]
 Identifier0 | Name0 | Image_Path0
 Identifier1 | Name1 | Image_Path1
-[SCRIPT SECTION]
+[DIALOGUE SECTION]
 IdentifierX | Line0
 IdentifierX | Line1
 ...

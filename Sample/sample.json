@@ -1,0 +1,30 @@
+{
+    "speakers": [
+        {
+            "name": "You",
+            "profile_image": "/img/player.png"
+        },
+        {
+            "name": "Adam",
+            "profile_image": "/img/adam.png"
+        },
+        {
+            "name": "Priscilla",
+            "profile_image": "/img/princess.png"
+        }
+    ],
+    "script": {
+        "speaker": [
+            0,
+            1,
+            0,
+            2
+        ],
+        "lines": [
+            "Hi there",
+            "I'm adam",
+            "Where's eve",
+            "lorem ipsum dolor"
+        ]
+    }
+}
